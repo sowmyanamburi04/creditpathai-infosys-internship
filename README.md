@@ -61,7 +61,7 @@ Confusion Matrix:
 
 **1. Clone the repository**
 ```bash
-git clone <your-repository-url>
+git clone <sowmyanamburi04>git
 cd CreditPathAI
 ```
 
